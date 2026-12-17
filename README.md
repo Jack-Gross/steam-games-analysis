@@ -1,6 +1,6 @@
 # Steam Games Analysis (BUS 3392 Group Project)
 
-**Team:** Jack Gross & Courtney
+**Team:** Jack Gross & Courtney Yuen
 
 Python analysis of the Kaggle Steam Games dataset (`steam_games.csv`, 152,593 games) in Google Colab.
 
